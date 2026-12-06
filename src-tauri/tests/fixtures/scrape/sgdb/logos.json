@@ -1,0 +1,4 @@
+{"success":true,"page":0,"total":2,"limit":50,"data":[
+{"id":300,"score":0,"style":"official","width":800,"height":300,"nsfw":false,"humor":false,"notes":null,"mime":"image/png","language":"en","url":"https://cdn2.steamgriddb.com/logo/ddd444.png","thumb":"https://cdn2.steamgriddb.com/thumb/ddd444.png","lock":false,"epilepsy":false,"upvotes":5,"downvotes":0,"author":{"name":"someone","steam64":"76561190000000000","avatar":"https://example.invalid/a.jpg"}},
+{"id":301,"score":0,"style":"white","width":800,"height":300,"nsfw":false,"humor":false,"notes":null,"mime":"image/webp","language":"en","url":"https://cdn2.steamgriddb.com/logo/eee555.webp","thumb":"https://cdn2.steamgriddb.com/thumb/eee555.png","lock":false,"epilepsy":false,"upvotes":0,"downvotes":0,"author":{"name":"other","steam64":"76561190000000001","avatar":"https://example.invalid/b.jpg"}}
+]}

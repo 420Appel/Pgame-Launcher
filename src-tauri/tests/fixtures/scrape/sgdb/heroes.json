@@ -1,0 +1,3 @@
+{"success":true,"page":0,"total":1,"limit":50,"data":[
+{"id":200,"score":0,"style":"alternate","width":1920,"height":620,"nsfw":false,"humor":false,"notes":null,"mime":"image/jpeg","language":"en","url":"https://cdn2.steamgriddb.com/hero/ccc333.jpg","thumb":"https://cdn2.steamgriddb.com/thumb/ccc333.jpg","lock":false,"epilepsy":false,"upvotes":2,"downvotes":0,"author":{"name":"someone","steam64":"76561190000000000","avatar":"https://example.invalid/a.jpg"}}
+]}

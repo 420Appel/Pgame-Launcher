@@ -1,0 +1,51 @@
+:root {
+  --bg: #171a21;
+  --bg-2: #1b2838;
+  --panel: #2a3f5a;
+  --panel-hover: #35506f;
+  --text: #c7d5e0;
+  --text-dim: #8f98a0;
+  --accent: #66c0f4;
+  --play-from: #5c7e10;
+  --play-to: #75b022;
+  --danger: #c0392b;
+  --warn: #b8962e;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Motiva Sans", "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+}
+
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: none;
+  border-radius: 3px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) { background: var(--panel-hover); }
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+input, select {
+  font: inherit;
+  color: var(--text);
+  background: #101822;
+  border: 1px solid #3a4f66;
+  border-radius: 3px;
+  padding: 6px 8px;
+}
+input:focus, select:focus { outline: 1px solid var(--accent); }
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-thumb { background: #3a4f66; border-radius: 5px; }
+::-webkit-scrollbar-track { background: transparent; }

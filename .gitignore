@@ -1,0 +1,33 @@
+# Real test library (games, archives) — never commit
+/temp Pgames/
+/test-library/
+/Pgames/
+/acceptatie-import/
+/acceptatie-fase4/
+/acceptatie-fase4-bron/
+
+# Rust / Tauri
+/target/
+/src-tauri/target/
+/src-tauri/gen/
+
+# Frontend
+node_modules/
+/dist/
+/build/
+.svelte-kit/
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+
+# Claude local
+.claude/settings.local.json
+
+# Agent worktrees
+/.claude/worktrees/
+/test bin/
